@@ -1,0 +1,14 @@
+[2025-12-09 16:32:56 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
+[2025-12-09 16:47:43 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:43 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 16:47:43 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:43 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 16:47:44 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:44 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 16:47:57 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:57 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 16:47:58 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:58 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 16:47:58 : INFO] - Cache for URL: http://localhost/belleza/ has been purged, triggered by action: save_post 
+[2025-12-09 16:47:58 : INFO] - Cache for author page URL: http://localhost/belleza/author/admin/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2025-12-09 17:02:41 : INFO] - Full Cache Purge triggered by: plugin activation/deactivation 
